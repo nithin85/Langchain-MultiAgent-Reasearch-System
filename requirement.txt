@@ -1,0 +1,20 @@
+# core LLM + Langchain eco system
+langchain-core>=1.0,<2
+langchain-ollama>=1.0,<2
+langchain>=1.0,<2
+langchain-community>=0,<2
+langchain-classic
+streamlit>=1.0,<3
+
+# Tavily web search tools
+tavily-python>=0.3.0
+
+# Web scraping tool
+beautifulsoup4>=4.12.0
+readability-lxml
+trafilatura
+requests>=2.0,<3
+lxml>=5.0.0
+
+# environmental variables
+python-dotenv>=1.0.0
