@@ -5,6 +5,7 @@ langchain>=1.0,<2
 langchain-community>=0,<2
 langchain-classic
 streamlit>=1.0,<3
+langchain_gorq>=1.0
 
 # Tavily web search tools
 tavily-python>=0.3.0
@@ -15,6 +16,7 @@ readability-lxml
 trafilatura
 requests>=2.0,<3
 lxml>=5.0.0
+rich>=13.7.0
 
 # environmental variables
 python-dotenv>=1.0.0
