@@ -5,7 +5,7 @@ langchain>=1.0,<2
 langchain-community>=0,<2
 langchain-classic
 streamlit>=1.0,<3
-langchain_gorq>=1.0
+langchain-groq
 
 # Tavily web search tools
 tavily-python>=0.3.0
